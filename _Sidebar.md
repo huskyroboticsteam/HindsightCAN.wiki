@@ -1,6 +1,6 @@
 * [Home](https://github.com/huskyroboticsteam/HindsightCAN/wiki)
 * [ID Packet Layout](https://github.com/huskyroboticsteam/HindsightCAN/wiki/ID-Packet-Layout)
-    - [Device Groups](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Device-Groups)
+* [Device Groups](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Device-Groups)
     - [Master Serial](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Master-Serial)
     - [Power Serial](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Power-Serial)
     - [Motor Controller Serial](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Motor-Unit-Serial)
