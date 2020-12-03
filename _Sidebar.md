@@ -5,7 +5,7 @@
     - [Power Serial](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Power-Serial)
     - [Motor Controller Serial](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Motor-Unit-Serial)
     - [Telemetry Serial](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Telemetry-Serial)
-* [Common Packets]()
+* [Common Packets](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Common-Packets)
 * [GPIO Packets]()
 * [Motor Unit Packets]()
 * [Sensor Boards Packets]()
