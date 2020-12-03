@@ -1,8 +1,3 @@
-Welcome to the HindsightCAN wiki!
+Welcome to the CAN Library Documentation!
 
-
-|  test |   |   |   |   |
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+This is the Can Protocol for Hindsight and potentially all future rovers if your lead does not write new one!
