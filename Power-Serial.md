@@ -1,0 +1,9 @@
+|Device|Constant|Serial Number|
+|---|---|---|
+|Battery Managment|DEVICE_SERIAL_POWER_BATT_MAN|0x01|
+|Chassis Power Distro|DEVICE_SERIAL_POWER_CHASSIS_MAIN|0x02|
+|Chassis Drive PDB Left|DEVICE_SERIAL_POWER_CHASSIS_DRIVE_L|0x03|
+|Chassis Drive PDB Right|DEVICE_SERIAL_POWER_CHASSIS_DRIVE_R|0x04|
+|Power Arm Lower 1|DEVICE_SERIAL_POWER_ARM_LOWER_1|0x05|
+|Power Arm Lower 2 (Remove)|DEVICE_SERIAL_POWER_ARM_LOWER_2|0x06|
+|Power Science (Remove)|DEVICE_SERIAL_POWER_SCIENCE|0x07|
