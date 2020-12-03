@@ -1,3 +1,5 @@
+# Group: 0x4 Motor Unit
+
 Device|Constant|Serial Number
 ---|---|---
 Base Rotation|DEVICE_SERIAL_MOTOR_BASE|0x01
