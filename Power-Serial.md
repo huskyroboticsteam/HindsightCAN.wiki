@@ -1,3 +1,5 @@
+# Group: 0x03
+
 |Device|Constant|Serial Number|
 |---|---|---|
 |Battery Managment|DEVICE_SERIAL_POWER_BATT_MAN|0x01|
