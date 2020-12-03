@@ -11,5 +11,3 @@ Motor Controllers|0b0100 = 0x4|Motor Units, (future Brushless controllers)
 Telemetry Boards|0b0101 = 0x5|Science Sensor, Temperature Monitor, Localization, IMU
 GPIO Boards|0b0110 = 0x6|GPIO Boards / Expansions
 Science Board|0b0111 = 0x7|Science Board
-
-Note: A group code with 0x11XX cannot have packets containing sender serial Information
