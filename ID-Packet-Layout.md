@@ -20,3 +20,7 @@ Data packets would start as follows:
 
 **Bytes 2-7** General purpose data bytes, the use of which are specified by the packet description.
 
+|Packet Scope| Packet ID range|
+|---|---|
+|Group Packets|0x00 ... 0xEF|
+|Common Packet|0xF0 ... 0xFF|
