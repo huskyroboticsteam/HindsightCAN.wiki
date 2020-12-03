@@ -1,6 +1,6 @@
 The packets should be implemented for all boards
 
-Packet Name|Packet ID|Priority|B1|B2|B3|B4|B5|B6|B7|
+Packet Name|Packet ID|Priority|Byte 1|Byte 2|Byte 3|Byte 4|Byte 5|Byte 6|Byte 7|
 ---|---|---|---|---|---|---|--|---|---
 **Emergency Stop**|0xF0|High|Sender Serial Number|Error Code*|
 **Heartbeat**|0xF1|High?|Sender Serial Number|Heartbeat leniency Code*|System Timestamp (MSB)|->|System Timestamp (LSB)|
