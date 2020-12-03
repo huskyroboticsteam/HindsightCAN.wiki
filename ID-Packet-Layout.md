@@ -6,6 +6,7 @@
 |Priority indicator, 0 for high priority, 1 for normal priority|Device Group (receiver), i.e. power distribution boards, motor units, telemetry boards|Device serial number, usually set by SMD switches.  Each board within a device group has a unique serial number, but not unique to devices in other groups|
 
 #Message scope
+
 Using both device groups and serial numbers, any board on the rover can be uniquely addressed.  This would require the follow CAN controller hardware filters for normal and high priorities, i.e. 6 total filters:
 |Broadcast Type| Device Group | Serial Number
 |---|---|---|
