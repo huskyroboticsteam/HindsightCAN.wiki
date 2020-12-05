@@ -9,7 +9,7 @@
     - [Common Packets API]
 * [GPIO Packets]
 * [Motor Unit Packets](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Motor-Unit-Packets)
-    - [Motor Unit API]
+    - [Motor Unit API](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Motor-Unit-APIs)
 * [Sensor Boards Packets]
 * [Power Boards Packets]
 * [Science Boards Packets]
