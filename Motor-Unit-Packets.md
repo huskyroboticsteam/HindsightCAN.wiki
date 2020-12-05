@@ -5,7 +5,7 @@ Packet Name|Direction|Priority|Packet ID|B1|B2|B3|B4|B5|B6|B7|
 ---|---|---|---|---|---|---|--|---|---|---|
 **Mode Set**|Recieve|Normal|0x00|Mode Set Byte|
 ||||0x01
-**Chip Type Response**|Send|Normal|0x02|Sender Serial Number|Sender Chip Type
+||||0x02
 **Motor PWM & Direction**|Receive|Normal|0x03|PWM & Direction int32_t MSB| LSB|
 **Motor PID Position Target**|Receive|Normal|0x04|Target to 1000th degree int32_t MSB|->|->|LSB|
 **P Coefficient Set**|Receive|Normal|0x05|P_Coefficient int32_t MSB|->|->|LSB|
@@ -16,3 +16,25 @@ Packet Name|Direction|Priority|Packet ID|B1|B2|B3|B4|B5|B6|B7|
 **Encoder Pulse Per Joint Revolution Set**|Receieve|Normal|0x0A|Encoder Pulse per joint Rev uint32_t MSB|->|->|LSB
 **Maximum Joint Revolutions Set**|Receive|Normal|0x0B|Maximum Joint Rotation in quarter rotation|
 **Initialize Encoder**|Receive|Normal|0x0C|Initilization Packet|
+
+# Packet Details
+Additional information of the packet
+
+## Mode Set
+|Mode Set Byte| Description|
+|--|--|
+|0x00|PWM Control|
+|0x01|PID Control|
+
+## PID Coefficients
+The **Coefficients** sent are in units of 10000. So sending a 1 will be interpreted as 10000.
+
+## Limit Switch Alert
+**Limit Switch Status**: Each bit represents a limit switch state. If a bit is set to 1 it means it is closed, 0 means it is open.
+
+## Initialize Encoder
+Initialization Packet
+bit|7|6|5|4|3|2|1|0
+|---|---|---|---|---|---|---|---|---|
+|**Description:**|X|X|X|X|X|1 means motor board uses a potentiometer, 0 means the motor board uses a encoder|1 means reverse angle dirction|1 means set Encoder to Angle 0, 0 means ignore|
+
