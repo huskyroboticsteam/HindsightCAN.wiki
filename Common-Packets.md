@@ -19,6 +19,9 @@ Packet Name|Priority|Packet ID|B1|B2|B3|B4|B5|B6|B7|
 |---|---|
 0x00|General/Unknown Error
 
+## RGB Values
+0x00 means off 0xFF means full brightness
+
 ## Telemetry Codes
 Telemetry Type|TTC|Data Bits
 |---|---|---|
