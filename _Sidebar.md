@@ -7,7 +7,7 @@
     - [Telemetry Serial](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Telemetry-Serial)
 * [Common Packets](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Common-Packets)
 * [GPIO Packets]()
-* [Motor Unit Packets]()
+* [Motor Unit Packets](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Motor-Unit-Packets)
 * [Sensor Boards Packets]()
 * [Power Boards Packets]()
 * [Science Boards Packets]()
