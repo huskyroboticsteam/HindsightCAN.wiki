@@ -2,7 +2,7 @@ The packets should be implemented for all boards
 
 Packet Name|Priority|Packet ID|B1|B2|B3|B4|B5|B6|B7|
 ---|---|---|---|---|---|---|--|---|---
-**Emergency Stop**|High|0xF0|Sender Serial Number|Error Code*|
+**Emergency Stop**|High|0xF0|Sender Serial Number|Error Code|
 **Heartbeat**|High?|0xF1|Sender Serial Number|Heartbeat leniency Code*|System Timestamp (MSB)|->|System Timestamp (LSB)|
 **Failure Report**|High|0xF2|Sender Serial Number|ID of Failed Packet|
 **Override Protection**|High|0xF3
@@ -12,6 +12,34 @@ Packet Name|Priority|Packet ID|B1|B2|B3|B4|B5|B6|B7|
 **LED Color**|Normal|0xF7|R Byte|G Byte|B Byte|LED Addresss|Reset RGB Routine|
 **Chip Type Pull**|Normal|0xF8|
 **Chip Type Response**|Normal|0xF9|
+
+## Error Code
+
+|Error Code Byte| Error Code Description|
+|---|---|
+0x00|General/Unknown Error
+
+## Telemetry Codes
+Telemetry Type|TTC|Data Bits
+|---|---|---|
+Voltage|0x00|int32 (signed). mV Reading. (V Reading * 1000)
+Current|0x01|int32 (signed). mA Reading. (A Reading * 1000)
+Power Rail State|0x02|(u)int32. Each bit represents a bit packed bool, 1=on; 0=off
+Temperature|0x03|int32 (signed). Reading in C * 1000
+Angular Position|0x04|int32 (signed). Reading in degrees * 1000
+GPS Latitude|0x05|uint32. (decimal latitude + 90) * 10,000,000
+GPS Longitude|0x06|uint32. (decimal longitude + 180) * 10,000,000
+Magnetometer Direction|0x07|int32 (signed). Compass heading * 1000
+Accelerometer X|0x08|int32 (signed). Acceleration in m/s/s * 1000
+Accelerometer Y|0x09|int32 (signed). Acceleration in m/s/s * 1000
+Accelerometer Z|0x0A|int32 (signed). Acceleration in m/s/s * 1000
+Gyro X|0x0B|int32 (signed). Degrees per second * 1000
+Gyro Y|0x0C|int32 (signed). Degrees per second * 1000
+Gyro Z|0x0D|int32 (signed). Degrees per second * 1000
+Limit Switch Status|0x0E|(u)int32. 1=closed; 0=open.  Starting with LS bit, bit 0 represents limit switch 0 status. bit 1 represents limit switch 1 status, etc.
+ADC Raw Values|0x0F|uint8 for channel number, then (u)int16 for data
+GPIO State|0x10|uint8 for register number, uint8 for state of pins on that register
+Chip Type|0x11|uint8 const defined for each variation of microcontroller
 
 
 
