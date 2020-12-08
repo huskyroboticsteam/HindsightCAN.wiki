@@ -1,5 +1,7 @@
 Port file template [here](https://github.com/huskyroboticsteam/HindsightCAN/blob/master/PortFiles/PortTemplate.c)
 
+Details of expected behavior can be found in [port.h](https://github.com/huskyroboticsteam/HindsightCAN/blob/master/Port.h)
+
 ## Functions that need to be implemented for each port:
 ```C
 void InitCAN(int deviceGroupInput, int deviceAddressInput);
