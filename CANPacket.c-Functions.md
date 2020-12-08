@@ -1,3 +1,5 @@
+These are functions that are used to help develop CAN packets. Information on what these functions take in as parameters can be found [here](https://github.com/huskyroboticsteam/HindsightCAN/blob/master/CANPacket.c)
+
 ## Contructing CAN packet
 |Function|Tested|
 |---|---|
