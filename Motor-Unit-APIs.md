@@ -1,38 +1,50 @@
 These are functions that are used for assembling and parsing the Motor Unit Packets. Information on what these packets take in as parameters can be found [here](https://github.com/huskyroboticsteam/HindsightCAN/blob/master/CANMotorUnit.h)
 
 ## Mode
-* AssembleModeSetPacket
-* GetModeFromPacket
+|Function|Tested|
+|---|---|
+AssembleModeSetPacket|✔
+GetModeFromPacket|✔
 
 ## PWM
-* AssemblePWMDirSetPacket
-* GetPWMFromPacket
-* GetDirectionFromPacket
+|Function|Tested|
+|---|---|
+AssemblePWMDirSetPacket|✔
+GetPWMFromPacket|✔
+GetDirectionFromPacket
 
 ## PID
-* AssemblePIDTargetSetPacket
-* GetPIDTargetFromPacket
-* AssemblePSetPacket
-* GetPFromPacket
-* AssembleISetPacket
-* GetIFromPacket
-* AssembleDSetPacket
-* GetDFromPacket
+|Function|Tested|
+|---|---|
+AssemblePIDTargetSetPacket|✔
+GetPIDTargetFromPacket|✔
+AssemblePSetPacket|✔
+GetPFromPacket|✔
+AssembleISetPacket|✔
+GetIFromPacket|✔
+AssembleDSetPacket|✔
+GetDFromPacket|✔
 
 ## Initialize from Mode (Currently unused)
-* AssembleInitializePacket
-* GetInitModeFromPacket
+|Function|Tested|
+|---|---|
+AssembleInitializePacket
+GetInitModeFromPacket
 
 ## Limit Switch
-* AssembleLimitSwitchAlertPacket
-* GetLimStatusFromPacket
+|Function|Tested|
+|---|---|
+AssembleLimitSwitchAlertPacket|✔
+GetLimStatusFromPacket|✔
 
 ## Encoder
-* AssembleEncoderPPJRSetPacket
-* GetEncoderPPJRFromPacket
-* AssembleMaxJointRevolutionPacket
-* GetMaxJointRevolutionsFromPacket
-* AssembleEncoderInitializePacket
-* GetEncoderTypeFromPacket
-* GetEncoderDirectionFromPacket
-* GetEncoderZeroFromPacket
+|Function|Tested|
+|---|---|
+AssembleEncoderPPJRSetPacket|✔
+GetEncoderPPJRFromPacket|✔
+AssembleMaxJointRevolutionPacket
+GetMaxJointRevolutionsFromPacket
+AssembleEncoderInitializePacket
+GetEncoderTypeFromPacket
+GetEncoderDirectionFromPacket
+GetEncoderZeroFromPacket
