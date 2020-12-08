@@ -1,35 +1,49 @@
 These are functions that are used for assembling and parsing the Common Packets. Information on what these packets take in as parameters can be found [here](https://github.com/huskyroboticsteam/HindsightCAN/blob/master/CANCommon.h)
 
 ## Emergency 
-* AssembleEmergencyStopPacket
-* AssembleGroupBroadcastingEmergencyStopPacket
-* AssembleBrodcastEmergencyStopPacket
-* GetEmergencyStopErrorCode
+|Function|Tested|
+|---|---|
+AssembleEmergencyStopPacket
+AssembleGroupBroadcastingEmergencyStopPacket
+AssembleBrodcastEmergencyStopPacket
+GetEmergencyStopErrorCode
 
 ## Heartbeat (currently unused)
-* GetTimeBetweenHeartbeatPacket
-* GetHeartbeatTimeStamp
-* AssembleHeartbeatPacket
+|Function|Tested|
+|---|---|
+GetTimeBetweenHeartbeatPacket
+GetHeartbeatTimeStamp
+AssembleHeartbeatPacket
 
 ## Failure Report
-* AssembleFailReportPacket
+|Function|Tested|
+|---|---|
+AssembleFailReportPacket
 
 ## Override Protection
-* AssembleOverrideProtectionPacket
+|Function|Tested|
+|---|---|
+AssembleOverrideProtectionPacket
 
 ## Chiptype
-* AssembleChipTypePullPacket
-* AssembleChipTypeReportPacket
-* GetChipTypeFromPacket
+|Function|Tested|
+|---|---|
+AssembleChipTypePullPacket
+AssembleChipTypeReportPacket
+GetChipTypeFromPacket
 
 ## Telemetry
-* AssembleTelemetryTimingPacket
-* GetTelemetryTimingFromPacket
-* AssembleTelemetryPullPacket
-* AssembleTelemetryReportPacket
-* DecodeTelemetryDataSigned
-* DecodeTelemetryDataUnsigned
-* DecodeTelemetryType
+|Function|Tested|
+|---|---|
+AssembleTelemetryTimingPacket
+GetTelemetryTimingFromPacket
+AssembleTelemetryPullPacket
+AssembleTelemetryReportPacket|✔|
+DecodeTelemetryDataSigned
+DecodeTelemetryDataUnsigned
+DecodeTelemetryType
 
 ## RGB Data
-* AssembleRGBColorPacket
+|Function|Tested|
+|---|---|
+AssembleRGBColorPacket
