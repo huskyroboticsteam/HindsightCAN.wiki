@@ -1,3 +1,5 @@
+The port file is used to help configure the device you are using to be compatible with the CAN library.
+
 Port file template [here](https://github.com/huskyroboticsteam/HindsightCAN/blob/master/PortFiles/PortTemplate.c)
 
 Details of expected behavior can be found in [port.h](https://github.com/huskyroboticsteam/HindsightCAN/blob/master/Port.h)
