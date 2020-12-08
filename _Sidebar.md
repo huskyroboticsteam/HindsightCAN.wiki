@@ -7,7 +7,7 @@
     - [Telemetry Serial](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Telemetry-Serial)
 * [CAN Packets Helper Functions (API)](https://github.com/huskyroboticsteam/HindsightCAN/wiki/CANPacket.c-Functions)
 * [Port File](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Port-File)
-    - [PSoC4]
+    - [PSoC4](https://github.com/huskyroboticsteam/HindsightCAN/wiki/PortPSoC4)
     - [AT90CAN]
 * [Common Packets](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Common-Packets)
     - [Common Packets API](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Common-Packet-API)
