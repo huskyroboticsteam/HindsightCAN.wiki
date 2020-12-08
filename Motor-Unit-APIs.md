@@ -11,7 +11,7 @@ GetModeFromPacket|✔
 |---|---|
 AssemblePWMDirSetPacket|✔
 GetPWMFromPacket|✔
-GetDirectionFromPacket
+GetDirectionFromPacket|✔
 
 ## PID
 |Function|Tested|
