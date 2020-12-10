@@ -9,7 +9,7 @@
 * [Port File](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Port-File)
     - [PSoC4](https://github.com/huskyroboticsteam/HindsightCAN/wiki/PortPSoC4)
     - [AT90CAN](https://github.com/huskyroboticsteam/HindsightCAN/wiki/PortAT90CANxxx)
-    - [Jetson]
+    - [Jetson](https://github.com/huskyroboticsteam/HindsightCAN/wiki/PortJetson)
 * [Common Packets](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Common-Packets)
     - [Common Packets API](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Common-Packet-API)
 * [GPIO Packets]
