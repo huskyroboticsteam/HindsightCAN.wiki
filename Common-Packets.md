@@ -10,14 +10,23 @@ Packet Name|Priority|Packet ID|B1|B2|B3|B4|B5|B6|B7|
 **Telemetry Pull**|Normal|0xF5|Sender Serial Number|Telemetry Type Code|
 **Telemetry Report**|Normal|0xF6|Sender Serial Number| Telemetry Type Code|Data(MSB)|->|->|Data(LSB)
 **LED Color**|Normal|0xF7|R Byte|G Byte|B Byte|LED Addresss|Reset RGB Routine|
-**Chip Type Pull**|Normal|0xF8|
-**Chip Type Response**|Normal|0xF9|
+**Chip Type Pull**|Normal|0xF8|Sender Serial Number|Chip Type
+**Chip Type Response**|Normal|0xF9|Sender Serial Numbner|Chip Type
 
 ## Error Code
 
 |Error Code Byte| Error Code Description|
 |---|---|
 0x00|General/Unknown Error
+
+## Chip Type
+|Chip Type|Value|#define
+|--|--|--|
+Template|0x00|CHIP_TYPE_TEMPLATE
+STM32Fxxx|0x01|CHIP_TYPE_STM32Fxxx
+PSOC4|0x02|CHIP_TYPE_PSOC_CY8C4248AZI_L485
+AT90CAN|0x03|CHIP_TYPE_AT90CANxxx
+Testing|0xFF|CHIP_TYPE_TESTING
 
 ## RGB Values
 0x00 means off 0xFF means full brightness
