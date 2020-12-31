@@ -10,7 +10,7 @@ Packet Name|Priority|Packet ID|B1|B2|B3|B4|B5|B6|B7|
 **Telemetry Pull**|Normal|0xF5|Sender Serial Number|Telemetry Type Code|
 **Telemetry Report**|Normal|0xF6|Sender Serial Number| Telemetry Type Code|Data(MSB)|->|->|Data(LSB)
 **LED Color**|Normal|0xF7|R Byte|G Byte|B Byte|LED Addresss|Reset RGB Routine|
-**Chip Type Pull**|Normal|0xF8|Sender Serial Number|Chip Type
+**Chip Type Pull**|Normal|0xF8|Sender Serial Number
 **Chip Type Response**|Normal|0xF9|Sender Serial Numbner|Chip Type
 
 ## Error Code
