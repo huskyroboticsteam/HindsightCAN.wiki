@@ -1,5 +1,7 @@
 The science board uses a combination of its own specialized APIs and some APIs from the common and motor board section of the library.
 
+## Functions
+
 `void AssembleScienceMotorControlPacket(CANPacket *packetToAssemble,`
 	`uint8_t targetGroup,`
 	`uint8_t targetSerial,`
@@ -22,7 +24,17 @@ motor -> the number of the motor to control. Index starting at 0 so "motor 1" on
 
 PWMSet -> the signed PWM value to set the indicated motor to. Positive values for forward and negative values for reverse.
 
-!! Currently, the science API expects the motor to be 10 bits (-1023 -- +1023) but this should probably be fixed to be consistent with the 16-bit values used by the motor boards !!
+!! Currently, the science API expects the motor to be 10 bits (-1023 to +1023) but this should probably be fixed to be consistent with the 16-bit values used by the motor boards !!
+
+---
+
+`uint8_t GetScienceMotorIDFromPacket(CANPacket *packet)`
+
+`int16_t GetScienceMotorPWMFromPacket(CANPacket *packet)`
+
+These functions extract and return the motor ID and motor PWM value (respectfully) from a science motor control packet.
+
+Tested ✔
 
 ---
 
@@ -57,3 +69,62 @@ Moisture sensor|CAN_SCIENCE_SENSOR_MOISTURE|0x16|
 
 ---
 
+`void AssembleScienceServoPacket(CANPacket *packetToAssemble,`
+	`uint8_t targetGroup,`
+	`uint8_t targetSerial,`
+	`uint8_t servo,`
+	`uint8_t degrees)`
+
+Assemble a science servo set packet. Changes the setpoint of the specified servo the given number of degrees.
+
+Tested ✔
+
+Parameters:
+
+packetToAssemble -> output parameter to the packet to be populated
+
+targetGroup -> the target CAN ID group number (you probably want DEVICE_GROUP_SCIENCE)
+
+targetSerial -> the target serial number of the board.
+
+servo -> the number of the servo to set. **0 indexed**
+
+degrees -> the new setpoint of the servo in whole degrees 0-179
+
+---
+
+`uint8_t GetScienceServoIDFromPacket(CANPacket *packet)`
+
+`uint8_t GetScienceServoAngleFromPacket(CANPacket *packet)`
+
+These functions extract and return the servo ID and servo setpoint angle (respectfully) from a science servo set packet.
+
+Tested ✔
+
+---
+
+`void AssembleRGBColorPacket(CANPacket *packetToAssemble,`
+    `uint8_t targetGroup,`
+    `uint8_t targetSerial,`
+    `uint8_t addrLED,`
+    `uint8_t R,`
+    `uint8_t G,`
+    `uint8_t B)`
+
+This function assembles a packet to the set the RGB LEDs on various boards including the science board.
+
+Tested ❌
+
+packetToAssemble -> output parameter to the packet to be populated
+
+targetGroup -> the target CAN ID group number (you probably want DEVICE_GROUP_SCIENCE)
+
+targetSerial -> the target serial number of the board.
+
+addrLED -> the number of the RGB LED to set (probably 0-2 on most boards with 3 RGB LEDs)
+
+R -> the red value (0-255)
+
+G -> the green value (0-255)
+
+B -> the blue value (0-255)
