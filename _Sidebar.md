@@ -18,4 +18,4 @@
 * [Sensor Boards Packets](
 * [Power Boards Packets]
 * [Science Boards Packets](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Science-(Sensor)-Board-Packets)
-    - [Science Board API]
+    - [Science Board API](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Science-Board-API)
