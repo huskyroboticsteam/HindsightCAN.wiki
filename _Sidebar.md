@@ -15,6 +15,7 @@
 * [GPIO Packets]
 * [Motor Unit Packets](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Motor-Unit-Packets)
     - [Motor Unit API](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Motor-Unit-APIs)
+    - [Motor Unit FAQ](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Motor-Unit-FAQ)
 * [Sensor Boards Packets]
 * [Power Boards Packets]
 * [Science Boards Packets](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Science-(Sensor)-Board-Packets)
