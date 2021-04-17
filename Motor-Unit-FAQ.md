@@ -1,8 +1,8 @@
 Q: Where is the source code for the Motor Units?
 ---
 A: There are two diffrent motor units, one is using the 8bit AVR and the other is a PSoC 4. 
-* PSoC Motor Unit:
-* AVR Motor Unit:
+* PSoC Motor Unit: https://github.com/huskyroboticsteam/Motor-Unit-Firmware-A-2019-2020/tree/master/Motor%20Unit/MotorFirmware
+* AVR Motor Unit: https://github.com/huskyroboticsteam/Motor-Unit-Firmware-AVR-2020
 
 Q: Why is encoder data 0 When the joint is moving?
 ---
