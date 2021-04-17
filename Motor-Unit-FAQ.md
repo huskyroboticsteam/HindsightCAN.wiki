@@ -8,6 +8,10 @@ Q: Why is encoder data 0 When the joint is moving?
 ---
 A: Before reading the Encoder Data the Pulse Per Joint Revolution (PPJR) value must be sent to the motor board. This is because PPJR instantiates to 0 and the math to convert encoder ticks to degrees end up becoming 0.
 
+Q: Why am I getting 4x more ticks per rotation?
+---
+A: The motor units are able to sample at 4x resolution based on the A and B pulse from the encoder. As a result, we are able to get 4x the resolution.
+
 Q: Why is PID mode not doing anything?
 ---
 In order to use PID the following values must be initialize on the Motor Unit (sent from the controller/base computer):
