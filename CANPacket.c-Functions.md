@@ -11,9 +11,9 @@ WritePacketIDOnly|✔|
 ## Assembling data larger than a Byte
 |Function|Tested|
 |---|---|
-PackIntIntoDataMSBFirst|✔|
+PackIntIntoDataMSBFirst|✔ - tested every value|
 PackShortIntoDataMSBFirst|✔|
-DecodeBytesToIntMSBFirst|✔|
+DecodeBytesToIntMSBFirst|✔ - tested every value|
 
 ## Parse Data
 |Function|Tested|
