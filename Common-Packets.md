@@ -52,6 +52,11 @@ Limit Switch Status|0x0E|(u)int32. 1=closed; 0=open.  Starting with LS bit, bit 
 ADC Raw Values|0x0F|uint8 for channel number, then (u)int16 for data
 GPIO State|0x10|uint8 for register number, uint8 for state of pins on that register
 Chip Type|0x11|uint8 const defined for each variation of microcontroller
+Quaternion W|0x12|int32 (signed). quaternion value
+Quaternion X|0x13|int32 (signed). quaternion value
+Quaternion Y|0x14|int32 (signed). quaternion value
+Quaternion Z|0x15|int32 (signed). quaternion value
+
 
 
 
