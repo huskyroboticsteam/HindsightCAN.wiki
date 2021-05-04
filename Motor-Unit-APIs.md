@@ -44,7 +44,7 @@ AssembleEncoderPPJRSetPacket|✔
 GetEncoderPPJRFromPacket|✔
 AssembleMaxJointRevolutionPacket
 GetMaxJointRevolutionsFromPacket
-AssembleEncoderInitializePacket
-GetEncoderTypeFromPacket
-GetEncoderDirectionFromPacket
-GetEncoderZeroFromPacket
+AssembleEncoderInitializePacket|?
+GetEncoderTypeFromPacket|?
+GetEncoderDirectionFromPacket|?
+GetEncoderZeroFromPacket|?
