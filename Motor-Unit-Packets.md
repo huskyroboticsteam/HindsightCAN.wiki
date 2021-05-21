@@ -16,7 +16,7 @@ Packet Name|Direction|Priority|Packet ID|B1|B2|B3|B4|B5|B6|B7|
 **Encoder Pulse Per Joint Revolution Set**|Receieve|Normal|0x0A|Encoder Pulse per joint Rev uint32_t MSB|->|->|LSB
 **Maximum Joint Revolutions Set**|Receive|Normal|0x0B|Maximum Joint Rotation in quarter rotation|
 **Initialize Encoder**|Receive|Normal|0x0C|Initilization Packet|
-**Mam PWM for PID**|Receive|Normal|0x0D|PWM max uint16_t MSB|LSB|
+**Max PWM for PID**|Receive|Normal|0x0D|PWM max uint16_t MSB|LSB|
 
 # Packet Details
 Additional information of the packet
