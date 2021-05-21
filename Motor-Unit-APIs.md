@@ -24,6 +24,8 @@ AssembleISetPacket|✔
 GetIFromPacket|✔
 AssembleDSetPacket|✔
 GetDFromPacket|✔
+AssembleMaxPWMPacket|
+GetMaxPWMFromPacket|
 
 ## Initialize from Mode (Currently unused)
 |Function|Tested|
