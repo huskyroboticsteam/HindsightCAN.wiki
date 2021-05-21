@@ -39,3 +39,5 @@ bit|7|6|5|4|3|2|1|0
 |---|---|---|---|---|---|---|---|---|
 |**Description:**|X|X|X|X|X|1 means motor board uses a potentiometer, 0 means the motor board uses a encoder|1 means reverse angle dirction|1 means set Encoder to Angle 0, 0 means ignore|
 
+## MAX PWM PID
+Notice that the uint16_t can create a much larger value than the int16_t can in the set PWM function. However, sending a value larger than or equal to the max value of int16_t (32,767) should be treated as 100% power. This is to keep it consistent with the set motor PWM direction.
