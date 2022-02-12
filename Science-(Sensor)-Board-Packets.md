@@ -5,7 +5,7 @@ Packet Name|Direction|Priority|Packet ID|B1|B2|B3|B4|B5|B6|B7|
 ---|---|---|---|---|---|---|--|---|---|---|
 **Science Motor Control**|Receive|Normal|0x03|PWM/direction value|Motor ID|
 **Science Servo Set**|Receive|Normal|0x0D|Servo number|Servo setpoint in degrees|
-**Science Servo Cont.|Receive|Normal|0x0E|Servo number|Speed (0-100%)|Direction (0 clockwise, 1 counter-clockwise)
+**Science Servo Cont.**|Receive|Normal|0x0E|Servo number|Speed (0-100%)|Direction (0 clockwise, 1 counter-clockwise)
 **Science Sensor Pull**|Receive|Normal|0xF5|Telemetry type code|
 **Science Sensor Report**|Send|Normal|0xF6|Telemetry type code|data byte|data byte|data byte|data byte|
 **RGB LED Color**|Receive|Normal|0xF7|RED|GREEN|BLUE|LED num|
