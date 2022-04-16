@@ -12,7 +12,7 @@ Packet Name|Direction|Priority|Packet ID|B1|B2|B3|B4|B5|B6|B7|
 **I Coefficient Set**|Receive|Normal|0x06|I_Coefficient int32_t MSB|->|->|LSB|
 **D Coefficient Set**|Receive|Normal|0x07|D_Coefficient int32_t MSB|->|->|LSB|
 **Initialize with Mode (not implemented yet)**|Receieve|Normal|0x08|
-**Limit Switch Alert**|Send|High|0x09|Sender Serial Number|Limit Switch Status|
+**Limit Switch Alert**|Send|High|0x09|Sender Group Code|Sender Serial Number|Limit Switch Status|
 **Encoder Pulse Per Joint Revolution Set**|Receieve|Normal|0x0A|Encoder Pulse per joint Rev uint32_t MSB|->|->|LSB
 **Maximum Joint Revolutions Set**|Receive|Normal|0x0B|Maximum Joint Rotation in quarter rotation|
 **Initialize Encoder**|Receive|Normal|0x0C|Initilization Packet|
