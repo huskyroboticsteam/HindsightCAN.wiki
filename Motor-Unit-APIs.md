@@ -39,6 +39,15 @@ GetInitModeFromPacket
 AssembleLimitSwitchAlertPacket|✔
 GetLimStatusFromPacket|✔
 
+## Potentiometer
+|Function|Tested|
+|---|---|
+AssemblePotHiSetPacket|
+AssemblePotLoSetPacket|
+GetPotInitADCFromPacket|
+GetPotInitmDegFromPacket|
+
+
 ## Encoder
 |Function|Tested|
 |---|---|
