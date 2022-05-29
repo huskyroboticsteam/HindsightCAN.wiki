@@ -1,4 +1,4 @@
-The packets should be implemented for all boards
+The packets should be implemented for all boards. Information on this page reflects CAN protocol version `v1.1.0` or later.
 
 Packet Name|Priority|Packet ID|B1|B2|B3|B4|B5|B6|B7|
 ---|---|---|---|---|---|---|--|---|---
@@ -56,6 +56,14 @@ Quaternion W|0x12|int32 (signed). quaternion value
 Quaternion X|0x13|int32 (signed). quaternion value
 Quaternion Y|0x14|int32 (signed). quaternion value
 Quaternion Z|0x15|int32 (signed). quaternion value
+Sensor 1|0x16|Board dependent sensor value
+Sensor 2|0x17|Board dependent sensor value
+Sensor 3|0x18|Board dependent sensor value
+Sensor 4|0x19|Board dependent sensor value
+Sensor 5|0x1A|Board dependent sensor value
+Sensor 6|0x1B|Board dependent sensor value
+
+The board dependent sensor values are currently only used for the science board - please see [Science Sensors](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Science-(Sensor)-Board-Packets#science-sensors).
 
 
 
