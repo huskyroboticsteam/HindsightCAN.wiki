@@ -5,6 +5,7 @@
     - [Power Serial](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Power-Serial)
     - [Motor Controller Serial](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Motor-Unit-Serial)
     - [Telemetry Serial](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Telemetry-Serial)
+    - [Science Serial](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Science-Serial)
 * [CAN Packets Helper Functions (API)](https://github.com/huskyroboticsteam/HindsightCAN/wiki/CANPacket.c-Functions)
 * [Port File](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Port-File)
     - [PSoC4](https://github.com/huskyroboticsteam/HindsightCAN/wiki/PortPSoC4)
