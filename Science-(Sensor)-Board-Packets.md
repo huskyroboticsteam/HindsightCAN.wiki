@@ -29,6 +29,7 @@ Cup lids|Positional|CAN_SCIENCE_SERVO_LIDS|0x1
 Microscope focus|Continuous|CAN_SCIENCE_SERVO_MICROSCOPE|0x2
 Camera Pan|Continuous|CAN_SCIENCE_SERVO_CAMERA_PAN|0x3
 Camera Tilt|Positional|CAN_SCIENCE_SERVO_CAMERA_TILT|0x4
+Drill Cover|Positional|CAN_SCIENCE_SERVO_DRILL_COVER|0x5
 
 ## Science Sensors
 Querying the science sensors can be done using the normal telemetry mechanism, using one of the following constants for the telemetry type code:
