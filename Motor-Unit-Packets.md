@@ -18,6 +18,7 @@ Packet Name|Direction|Priority|Packet ID|B1|B2|B3|B4|B5|B6|B7|
 **Initialize Encoder**|Receive|Normal|0x0C|Initilization Packet|
 **Max PWM for PID**|Receive|Normal|0x0D|PWM max uint16_t MSB|LSB|
 **PCA PWM**|Receive|Normal|0x0E|PCA pin uint8_t|On Time uint16_t MSB|LSB| Off Time uint16_t MSB|LSB|
+**PCA Servo**|Receive|Normal|0x11|Servo Num uint8_t|Angle (millideg) int32_t MSB|->|->|Angle (millideg) int32_t LSB|
 **Pot Set Low**|Receive|Normal|0x0F|ADC value uint16_t MSB|ADC value uint16_t LSB|Joint position (millideg) int32_t MSB|->|->|Joint position (millideg) int32_t LSB|
 **Pot Set High**|Receive|Normal|0x10|ADC value uint16_t MSB|ADC value uint16_t LSB|Joint position (millideg) int32_t MSB|->|->|Joint position (millideg) int32_t LSB|
 
