@@ -13,7 +13,6 @@
     - [Jetson](https://github.com/huskyroboticsteam/HindsightCAN/wiki/PortJetson)
 * [Common Packets](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Common-Packets)
     - [Common Packets API](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Common-Packet-API)
-* [GPIO Packets]
 * [Motor Unit Packets](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Motor-Unit-Packets)
     - [Motor Unit API](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Motor-Unit-APIs)
     - [Motor Unit FAQ](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Motor-Unit-FAQ)
