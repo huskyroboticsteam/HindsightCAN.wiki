@@ -49,4 +49,4 @@ Notice that the uint16_t can create a much larger value than the int16_t can in 
 
 ## Set Limit Switch Encoder Bound
 **Limit Switch Number:** Used to select which limit switch bound the count should be correlated with.  
-**Encoder Count:** The count that the quad dec should be set to at the limit switch in question
+**Encoder Count:** The count that the quad dec should be set to when the limit switch in question is hit
