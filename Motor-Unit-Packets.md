@@ -21,7 +21,7 @@ Packet Name|Direction|Priority|Packet ID|B1|B2|B3|B4|B5|B6|B7|
 **Pot Set Low**|Receive|Normal|0x0F|ADC value uint16_t MSB|ADC value uint16_t LSB|Joint position (millideg) int32_t MSB|->|->|Joint position (millideg) int32_t LSB|
 **Pot Set High**|Receive|Normal|0x10|ADC value uint16_t MSB|ADC value uint16_t LSB|Joint position (millideg) int32_t MSB|->|->|Joint position (millideg) int32_t LSB|
 **PCA Servo**|Receive|Normal|0x11|Servo Num uint8_t|Angle (millideg) int32_t MSB|->|->|Angle (millideg) int32_t LSB|
-**Set Limit Switch Encoder Bound**|Receieve|Normal|0x12|Limit Switch Number uint8_t|Encoder count int32_t MSB|->|->|Encoder count int32_t LSB
+**Set Limit Switch Encoder Bound**|Receieve|Normal|0x12|Limit Switch Number uint8_t|Encoder Count int32_t MSB|->|->|Encoder Count int32_t LSB
 
 # Packet Details
 Additional information of the packet
@@ -46,3 +46,7 @@ bit|7|6|5|4|3|2|1|0
 
 ## MAX PWM PID
 Notice that the uint16_t can create a much larger value than the int16_t can in the set PWM function. However, sending a value larger than or equal to the max value of int16_t (32,767) should be treated as 100% power. This is to keep it consistent with the set motor PWM direction.
+
+## Set Limit Switch Encoder Bound
+**Limit Switch Number:** Used to select which limit switch bound the count should be correlated with
+**Encoder Count:** The count that the quad dec should be set to at the limit switch in question
