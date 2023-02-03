@@ -48,5 +48,5 @@ bit|7|6|5|4|3|2|1|0
 Notice that the uint16_t can create a much larger value than the int16_t can in the set PWM function. However, sending a value larger than or equal to the max value of int16_t (32,767) should be treated as 100% power. This is to keep it consistent with the set motor PWM direction.
 
 ## Set Limit Switch Encoder Bound
-**Limit Switch Number:** Used to select which limit switch bound the count should be correlated with
+**Limit Switch Number:** Used to select which limit switch bound the count should be correlated with\n
 **Encoder Count:** The count that the quad dec should be set to at the limit switch in question
