@@ -3,11 +3,11 @@ These packets are made for the IMU Board and all similar sensor boards.
 
 Packet Name|Direction|Priority|Packet ID|B1|B2|B3|B4|B5|B6|B7|
 ---|---|---|---|---|---|---|--|---|---|---|
-**Read Operation Mode**|Receive|Normal|0x00|<Insert Parameters> <Insert Datatype>|
-**Write Operation Mode**|Receive|Normal|0x01|Test|ing|
+**Read Operation Mode**|Receive|Normal|0x00|
+**Write Operation Mode**|Receive|Normal|0x01| Operation Mode u_int8|
 **Send Operation Mode**|Send|Normal|0x02|
-**Query Calibration Status**|Receive|Normal|0x3|
-**Send Calibration Status**|Send|Normal|0x4|
+**Query Calibration Status**|Receive|Normal|0x03|
+**Send Calibration Status**|Send|Normal|0x04|
 **Read Accelerometer Offset**|Receive|Normal|0x10|
 **Read Magnetometer Offset**|Receive|Normal|0x11|
 **Read Gyroscope Offset**|Receive|Normal|0x12|
