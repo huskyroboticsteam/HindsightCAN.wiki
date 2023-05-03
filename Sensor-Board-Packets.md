@@ -1,28 +1,93 @@
+# CAN Packets
+
 These packets are made for the IMU Board and all similar sensor boards.
 
 
 Packet Name|Direction|Priority|Packet ID|B1|B2|B3|B4|B5|B6|B7|
 ---|---|---|---|---|---|---|--|---|---|---|
-**Read Operation Mode**|Receive|Normal|0x00|
-**Write Operation Mode**|Receive|Normal|0x01| Operation Mode uint8_t |
-**Send Operation Mode**|Send|Normal|0x02| Operation Mode uint8_t |
-**Query Calibration Status**|Receive|Normal|0x03|
-**Send Calibration Status**|Send|Normal|0x04| Calibration Status uint8_t |
-**Read Accelerometer Offset**|Receive|Normal|0x10| 
-**Read Magnetometer Offset**|Receive|Normal|0x11|
-**Read Gyroscope Offset**|Receive|Normal|0x12|
-**Read Radius Offset**|Receive|Normal|0x13|
-**Write Accelerometer Offset**|Receive|Normal|0x14| X Acceleration Offset MSB int16_t | X Acceleration Offset LSB | Y Acceleration Offset MSB int16_t| Y Acceleration Offset LSB | Z Acceleration Offset MSB int16_t | Z Acceleration Offset LSB |
-**Write Magnetometer Offset**|Receive|Normal|0x15| X Magnetometer Offset MSB int16_t | X Magnetometer Offset LSB | Y Magnetometer Offset MSB int16_t| Y Magnetometer Offset LSB | Z Magnetometer Offset MSB int16_t | Z Magnetometer Offset LSB |
-**Write Gyroscope Offset**|Receive|Normal|0x16| X Gyroscope Offset MSB int16_t | X Gyroscope Offset LSB | Y Gyroscope Offset MSB int16_t| Y Gyroscope Offset LSB | Z Gyroscope Offset MSB int16_t | Z Gyroscope Offset LSB |
-**Write Radius Offset**|Receive|Normal|0x17| Acceleration Radius MSB int16_t | Acceleration Radius LSB | Magnetometer Radius MSB int16_t | Magnetometer Radius LSB |
-**Send Accelerometer Offset**|Send|Normal|0x18| X Acceleration Offset MSB int16_t | X Acceleration Offset LSB | Y Acceleration Offset MSB int16_t| Y Acceleration Offset LSB | Z Acceleration Offset MSB int16_t | Z Acceleration Offset LSB |
-**Send Magnetometer Offset**|Send|Normal|0x19| X Magnetometer Offset MSB int16_t | X Magnetometer Offset LSB | Y Magnetometer Offset MSB int16_t| Y Magnetometer Offset LSB | Z Magnetometer Offset MSB int16_t | Z Magnetometer Offset LSB |
-**Send Gyroscope Offset**|Send|Normal|0x1A| X Gyroscope Offset MSB int16_t | X Gyroscope Offset LSB | Y Gyroscope Offset MSB int16_t| Y Gyroscope Offset LSB | Z Gyroscope Offset MSB int16_t | Z Gyroscope Offset LSB |
-**Send Radius Offset**|Send|Normal|0x1B| Acceleration Radius MSB int16_t | Acceleration Radius LSB | Magnetometer Radius MSB int16_t | Magnetometer Radius LSB |
+**Read Data**|Receive|Normal|0x01| Data Type uint8_t |
+**Send Data**|Send|Normal|0x02| Data MSB int32_t | ---> | ---> | Data LSB int32_t |
+**Read Operation Mode**|Receive|Normal|0x11|
+**Write Operation Mode**|Receive|Normal|0x12| Operation Mode uint8_t |
+**Send Operation Mode**|Send|Normal|0x13| Operation Mode uint8_t |
+**Query Calibration Status**|Receive|Normal|0x14|
+**Send Calibration Status**|Send|Normal|0x15| Calibration Status uint8_t |
+**Read Accelerometer Offset**|Receive|Normal|0x21| 
+**Read Magnetometer Offset**|Receive|Normal|0x22|
+**Read Gyroscope Offset**|Receive|Normal|0x23|
+**Read Radius Offset**|Receive|Normal|0x24|
+**Write Accelerometer Offset**|Receive|Normal|0x25| X Acceleration Offset MSB int16_t | X Acceleration Offset LSB | Y Acceleration Offset MSB int16_t| Y Acceleration Offset LSB | Z Acceleration Offset MSB int16_t | Z Acceleration Offset LSB |
+**Write Magnetometer Offset**|Receive|Normal|0x26| X Magnetometer Offset MSB int16_t | X Magnetometer Offset LSB | Y Magnetometer Offset MSB int16_t| Y Magnetometer Offset LSB | Z Magnetometer Offset MSB int16_t | Z Magnetometer Offset LSB |
+**Write Gyroscope Offset**|Receive|Normal|0x27| X Gyroscope Offset MSB int16_t | X Gyroscope Offset LSB | Y Gyroscope Offset MSB int16_t| Y Gyroscope Offset LSB | Z Gyroscope Offset MSB int16_t | Z Gyroscope Offset LSB |
+**Write Radius Offset**|Receive|Normal|0x28| Acceleration Radius MSB int16_t | Acceleration Radius LSB | Magnetometer Radius MSB int16_t | Magnetometer Radius LSB |
+**Send Accelerometer Offset**|Send|Normal|0x29| X Acceleration Offset MSB int16_t | X Acceleration Offset LSB | Y Acceleration Offset MSB int16_t| Y Acceleration Offset LSB | Z Acceleration Offset MSB int16_t | Z Acceleration Offset LSB |
+**Send Magnetometer Offset**|Send|Normal|0x2A| X Magnetometer Offset MSB int16_t | X Magnetometer Offset LSB | Y Magnetometer Offset MSB int16_t| Y Magnetometer Offset LSB | Z Magnetometer Offset MSB int16_t | Z Magnetometer Offset LSB |
+**Send Gyroscope Offset**|Send|Normal|0x2B| X Gyroscope Offset MSB int16_t | X Gyroscope Offset LSB | Y Gyroscope Offset MSB int16_t| Y Gyroscope Offset LSB | Z Gyroscope Offset MSB int16_t | Z Gyroscope Offset LSB |
+**Send Radius Offset**|Send|Normal|0x2C| Acceleration Radius MSB int16_t | Acceleration Radius LSB | Magnetometer Radius MSB int16_t | Magnetometer Radius LSB |
 
 # Packet Details
 Additional information of the packet
+
+## Read Data
+This packet is sent from the Jetson to the GPS IMU board to request data. It takes a uint8_t representing the data type as below:
+
+Data Type | Defined Constant | Numerical Value
+----- | ----- | ----- 
+Angular Position | ANG_POS | 0x04
+Latitude | GPS_LAT | 0x05
+Longitude | GPS_LON | 0x06
+X Acceleration | ACCEL_X | 0x08
+Y Acceleration | ACCEL_Y | 0x09
+Z Acceleration | ACCEL_Z | 0x0A
+X Gyroscope | GYRO_X | 0x0B
+Y Gyroscope | GYRO_Y | 0x0C
+Z Gyroscope | GYRO_Z | 0x0D
+W Quaternion | QUAT_W | 0x12
+X Quaternion | QUAT_X | 0x13
+Y Quaternion | QUAT_Y | 0x14
+Z Quaternion | QUAT_Z | 0x15
+
+## Send Data
+This packet is sent from the GPS IMU board to the Jetson. It carries an int32_t representing the data requested.
+
+## Read Operation Mode
+This packet is sent from the Jetson to the GPS IMU board to ask for the current operation mode.
+
+## Write Operation Mode
+This packet is sent from the Jetson to the GPS IMU board to set the IMU operation mode. It takes in a single uint8_t representing the new operation mode of the IMU. The operation modes are defined as below:
+
+## Send Operation Mode
+This packet is sent from the GPS IMU board to the Jetson to report the current operation mode.
+
+## Query Calibration Status
+
+
+## Send Calibration Status
+
+## Read Accelerometer Offset
+
+## Read Magnetometer Offset
+
+## Read Gyroscope Offset
+
+## Read Radius Offset
+
+## Write Accelerometer Offset
+
+## Write Magnetometer Offset
+
+## Write Gyroscope Offset
+
+## Write Radius Offset
+
+## Send Accelerometer Offset
+
+## Send Magnetometer Offset
+
+## Send Gyroscope Offset
+
+## Send Radius Offset
+
 
 ## Calibrate IMU
 This packet lets you calibrate the IMU <WRITE REAL EXPLANATION>
