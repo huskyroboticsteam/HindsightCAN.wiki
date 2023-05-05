@@ -57,46 +57,48 @@ This packet is sent from the Jetson to the GPS IMU board to ask for the current 
 This packet is sent from the Jetson to the GPS IMU board to set the IMU operation mode. It takes in a single uint8_t representing the new operation mode of the IMU. The operation modes are defined as below:
 
 ## Send Operation Mode
-This packet is sent from the GPS IMU board to the Jetson to report the current operation mode.
+This packet is sent from the GPS IMU board to the Jetson to report the current operation mode in a single uint8_t.
 
 ## Query Calibration Status
+This packet is sent from the Jetson to the GPS IMU board to get the calibration status of the IMU.
 
 
 ## Send Calibration Status
+This packet is sent from the GPS IMU board to the Jetson to report the calibration status of the IMU in a single uint8_t
 
 ## Read Accelerometer Offset
+This packet is sent from the Jetson to the GPS IMU board to get the accelerometer x, y, z offsets.
 
 ## Read Magnetometer Offset
+This packet is sent from the Jetson to the GPS IMU board to get the magnetometer x, y, z offsets.
 
 ## Read Gyroscope Offset
+This packet is sent from the Jetson to the GPS IMU board to get the gyroscope x, y, z offsets.
 
-## Read Radius Offset
+## Read Radius Offset (Radius offsets can be read but not set)
+This packet is sent from the Jetson to the GPS IMU board to get the radius offsets for the accelerometer and magnetometer.
 
 ## Write Accelerometer Offset
+This packet is sent from the Jetson to the GPS IMU board to set the accelerometer x, y, z offsets. It accepts three int16_t values, representing the x offset, y offset, and z offset with MSB representation. 
 
 ## Write Magnetometer Offset
+This packet is sent from the Jetson to the GPS IMU board to set the magnetometer x, y, z offsets. It accepts three int16_t values, representing the x offset, y offset, and z offset with MSB representation. 
 
 ## Write Gyroscope Offset
+This packet is sent from the Jetson to the GPS IMU board to set the gyroscope x, y, z offsets. It accepts three int16_t values, representing the x offset, y offset, and z offset with MSB representation. 
 
-## Write Radius Offset
+## Write Radius Offset (The radius offset setting function doesn't currently work)
+This packet is sent from the Jetson to the GPS IMU board to set the radius offsets for the accelerometer and magnetometer. It accepts two int16_t values, representing the accelerometer offset and the magnetometer offset with MSB representation. 
 
 ## Send Accelerometer Offset
+This packet is sent from the GPS IMU board to the Jetson to report the accelerometer x, y, z offsets. It sends three int16_t values, representing the x offset, y offset, and z offset with MSB representation.
 
 ## Send Magnetometer Offset
+This packet is sent from the GPS IMU board to the Jetson to report the magnetometer x, y, z offsets. It sends three int16_t values, representing the x offset, y offset, and z offset with MSB representation.
 
 ## Send Gyroscope Offset
+This packet is sent from the GPS IMU board to the Jetson to report the gyroscope x, y, z offsets. It sends three int16_t values, representing the x offset, y offset, and z offset with MSB representation.
 
-## Send Radius Offset
-
-
-## Calibrate IMU
-This packet lets you calibrate the IMU <WRITE REAL EXPLANATION>
-
-## Documentation Table Example
-This is an example table
-Servo|Servo Type|Servo Constant|Defined value
----|---|---|---
-Lazy Susan|Continuous|CAN_SCIENCE_SERVO_LAZY_SUSAN|0x0
-Cup lids|Positional|CAN_SCIENCE_SERVO_LIDS|0x1
-Microscope focus|Continuous|CAN_SCIENCE_SERVO_MICROSCOPE|0x2
+## Send Radius Offset (Radius offsets can be read but not set)
+This packet is sent from the GPS IMU board to the jetson to report the radius offsets for the accelerometer and magnetometer. It sends two int16_t values, representing the accelerometer offset and the magnetometer offset with MSB representation. 
 
