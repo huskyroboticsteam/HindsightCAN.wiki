@@ -8,9 +8,9 @@ Packet Name|Direction|Priority|Packet ID|B1|B2|B3|B4|B5|B6|B7|
 ||||0x02
 **Motor PWM & Direction**|Receive|Normal|0x03|PWM & Direction int16_t MSB|LSB|
 **Motor PID Position Target**|Receive|Normal|0x04|Target to 1000th degree int32_t MSB|->|->|LSB|
-**P Coefficient Set**|Receive|Normal|0x05|P_Coefficient int32_t MSB|->|->|LSB|
-**I Coefficient Set**|Receive|Normal|0x06|I_Coefficient int32_t MSB|->|->|LSB|
-**D Coefficient Set**|Receive|Normal|0x07|D_Coefficient int32_t MSB|->|->|LSB|
+**P Coefficient Set**|Receive|Normal|0x05|P_Coefficient*10 int32_t MSB|->|->|LSB|
+**I Coefficient Set**|Receive|Normal|0x06|I_Coefficient*10 int32_t MSB|->|->|LSB|
+**D Coefficient Set**|Receive|Normal|0x07|D_Coefficient*10 int32_t MSB|->|->|LSB|
 **Initialize with Mode (not implemented yet)**|Receieve|Normal|0x08|
 **Limit Switch Alert**|Send|High|0x09|Sender Group Code|Sender Serial Number|Limit Switch Status|
 **Encoder Pulse Per Joint Revolution Set**|Receieve|Normal|0x0A|Encoder Pulse per joint Rev uint32_t MSB|->|->|LSB
