@@ -22,6 +22,7 @@ Packet Name|Direction|Priority|Packet ID|B1|B2|B3|B4|B5|B6|B7|
 **Pot Set High**|Receive|Normal|0x10|ADC value uint16_t MSB|ADC value uint16_t LSB|Joint position (millideg) int32_t MSB|->|->|Joint position (millideg) int32_t LSB|
 **PCA Servo**|Receive|Normal|0x11|Servo Num uint8_t|Angle (millideg) int32_t MSB|->|->|Angle (millideg) int32_t LSB|
 **Set Limit Switch Encoder Bound**|Receieve|Normal|0x12|Limit Switch Number uint8_t|Encoder Count int32_t MSB|->|->|Encoder Count int32_t LSB
+**Set Peripherals**|Receieve|Normal|0x13|Peripheral ID uint8_t|Peripheral Set uint16_t MSB|Peripheral Set uint16_t LSB
 
 # Packet Details
 Additional information of the packet
@@ -53,3 +54,10 @@ Notice that the uint16_t can create a much larger value than the int16_t can in 
 
 ## Pot Set
 Sets the mapping between potentiometer value (ADC reading) and millidegrees.
+
+## Peripherals
+|Peripheral ID|Peripheral Name|Min. Value|Max. Value|
+|--|--|--|--|
+|0x00|Null|N/A|N/A
+|0x01|Laser|0|65536|
+|0x02|Linear Actuator|0 (off)|1 (on)|
