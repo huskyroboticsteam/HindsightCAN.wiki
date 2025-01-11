@@ -1,4 +1,4 @@
-These packets are made for the science board. Information on this page reflects CAN protocol version `v1.6.1` or later.
+These packets are made for the science board. Information on this page reflects CAN protocol version `v1.6.2` or later.
 Packet Name|Direction|Priority|Packet ID|B1|B2|B3|B4|B5|B6|B7|
 ---|---|---|---|---|---|---|--|---|---|---|
 **Science Lazy Susan Pos. Set**|Receive|Normal|0xFF|First cup pos. `uint8_t`|
