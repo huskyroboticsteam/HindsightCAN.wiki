@@ -10,6 +10,9 @@ Packet Name|Direction|Priority|Packet ID|B1|B2|B3|B4|B5|B6|B7|
 # Packet Details
 Additional information of the packet
 
+## Motors
+For controlling the motors, see the [Motor Packets](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Motor-Unit-Packets) page.
+
 ## Lazy Susan Position Set
 This packet lets you set the position of the first cup (the cup closest to the funnel at startup) in the Lazy Susan. The position can be one of 12, starting with `0` at the funnel and continuing clockwise through `11`; even positions are under the holes in the divider and odd positions are in between holes. Notable positions are
 Number|Position
