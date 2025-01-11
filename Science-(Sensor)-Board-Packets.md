@@ -1,11 +1,9 @@
-These packets are made for the science board. Information on this page reflects CAN protocol version `v1.1.0` or later.
-
-
+These packets are made for the science board. Information on this page reflects CAN protocol version `v1.6.1` or later.
 Packet Name|Direction|Priority|Packet ID|B1|B2|B3|B4|B5|B6|B7|
 ---|---|---|---|---|---|---|--|---|---|---|
-**Science Lazy Susan Pos. Set**|Receive|Normal|0x0C|First cup pos. `uint8_t`|
-**Science Servo Set**|Receive|Normal|0x0D|Servo number|Servo setpoint in degrees|
-**Science Cont. Servo Power Set**|Receive|Normal|0x0E|Servo number|Power `int8_t`|
+**Science Lazy Susan Pos. Set**|Receive|Normal|0xFF|First cup pos. `uint8_t`|
+**Science Servo Set**|Receive|Normal|0xFE|Servo number|Servo setpoint in degrees|
+**Science Cont. Servo Power Set**|Receive|Normal|0xFD|Servo number|Power `int8_t`|
 
 ## Motors
 For controlling the motors, see the [Motor Unit Packets](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Motor-Unit-Packets) page.
@@ -25,6 +23,7 @@ Number|Position
 The servo set packet lets you select a servo and set its target position in degrees from 0-179 to the nearest degree. This could be expanded to a 16-bit value for more precision if it is found to be needed.
 
 Continuous rotation servos are treated similarly to motors; the continuous servo set packet lets you select a servo and set its power from -100 to 100, where positive is clockwise.
+
 Servo|Servo Type|Servo Constant|Defined value
 ---|---|---|---
 Lazy Susan|Continuous|CAN_SCIENCE_SERVO_LAZY_SUSAN|0x0
@@ -48,3 +47,10 @@ The science board should respond with a corresponding telemetry report (ID_TELEM
 ## Science Sensor Report
 The science board will use ID_TELEMETRY_REPORT to report requested sensor values and encoder values.
 The data will be raw/unconverted values from the sensor, ADC or encoder. The telemetry type code indicates which sensor the report is for.
+
+## Legacy (CAN protocol `v1.6.1`)
+Packet Name|Direction|Priority|Packet ID|B1|B2|B3|B4|B5|B6|B7|
+---|---|---|---|---|---|---|--|---|---|---|
+**Science Lazy Susan Pos. Set**|Receive|Normal|0x0C|First cup pos. `uint8_t`|
+**Science Servo Set**|Receive|Normal|0x0D|Servo number|Servo setpoint in degrees|
+**Science Cont. Servo Power Set**|Receive|Normal|0x0E|Servo number|Power `int8_t`|
