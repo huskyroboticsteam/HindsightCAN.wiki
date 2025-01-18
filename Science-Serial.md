@@ -5,3 +5,5 @@
 |Drill Platform Motor 2|DEVICE_SERIAL_DRILL_PLATFORM_MOTOR2|0x12|
 |Drill Motor|DEVICE_SERIAL_DRILL_MOTOR|0x03|
 |Four Bar Linkage Motor|DEVICE_SERIAL_DRILL_FOUR_BAR_LINKAGE|0x13|
+
+The CAN packets for the URC Competition will be different from the URC Video
