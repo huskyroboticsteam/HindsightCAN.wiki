@@ -4,6 +4,8 @@ Packet Name|Direction|Priority|Packet ID|B1|B2|B3|B4|B5|B6|B7|
 **Science Lazy Susan Pos. Set**|Receive|Normal|0xFF|First cup pos. `uint8_t`|
 **Science Servo Set**|Receive|Normal|0xFE|Servo number|Servo setpoint in degrees|
 **Science Cont. Servo Power Set**|Receive|Normal|0xFD|Servo number|Power `int8_t`|
+**Motor Select**|Receive|Normal|0xFC|Motor Select Bits|
+**Science Stepper Turn Angle**|Receive|Normal|0xFB|Stepper ID|Angle (+clockwise degrees) `int8_t`|
 
 ## Motors
 For controlling the motors, see the [Motor Unit Packets](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Motor-Unit-Packets) page.
