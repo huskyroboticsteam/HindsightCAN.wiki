@@ -18,5 +18,5 @@
     - [Motor Unit FAQ](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Motor-Unit-FAQ)
 * [Sensor Boards Packets](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Sensor-Board-Packets)
 * [Power Boards Packets]
-* [Science Boards Packets](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Science-(Sensor)-Board-Packets)
+* [Science Boards Packets](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Science-Board-Packets)
     - [Science Board API](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Science-Board-API)
