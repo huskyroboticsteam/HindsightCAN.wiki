@@ -2,10 +2,10 @@ These packets are made for the science board. Information on this page reflects 
 Packet Name|Direction|Priority|Packet ID|B1|B2|B3|B4|B5|B6|B7|
 ---|---|---|---|---|---|---|--|---|---|---|
 **Science Servo Set**|Receive|Normal|0x0D|Servo number|Servo setpoint in degrees|
-**Science Cont. Servo Power Set**|Receive|Normal|0xFD|Servo number|Power `int8_t`|
+**Science Cont. Servo Power Set**|Receive|Normal|0x0E|Servo number|Power `int8_t`|
 **Motor Select**|Receive|Normal|0xFC|Motor Select Bits|
-**Science Stepper Turn Angle**|Receive|Normal|0xFB|Stepper ID|Angle (+clockwise degrees) `int8_t`|
-
+**Science Stepper Turn Angle**|Receive|Normal|0x0B|Stepper ID|Angle (+clockwise degrees) `int16_t`MSB|Angle LSB|Speed 'uint8_t'
+**Science Stepper Turn Steps**|Receive|Normal|0x0A|Stepper ID|Steps (+clockwise) `int16_t`MSB| Steps LSB|Speed 'uint8_t'
 ## Motors
 For controlling the motors, see the [Motor Unit Packets](https://github.com/huskyroboticsteam/HindsightCAN/wiki/Motor-Unit-Packets) page.
 
@@ -33,6 +33,9 @@ Microscope focus|Continuous|CAN_SCIENCE_SERVO_MICROSCOPE|0x2
 Camera Pan|Continuous|CAN_SCIENCE_SERVO_CAMERA_PAN|0x3
 Camera Tilt|Positional|CAN_SCIENCE_SERVO_CAMERA_TILT|0x4
 Drill Cover|Positional|CAN_SCIENCE_SERVO_DRILL_COVER|0x5
+
+## Science Steppers 
+Stepper ID's indexed starting from 1. Each can be turned bidirectionally either by an angle or a number of steps. Speed must be set by packet, setting to '0' will use the default speed decided by firmware.
 
 ## Science Sensors
 Querying the science sensors can be done using the normal telemetry mechanism, using one of the following constants for the telemetry type code:
